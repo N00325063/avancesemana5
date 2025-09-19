@@ -1,0 +1,8 @@
+C:\Users\UCLAB820\source\repos\A_S3\semana5\semana5\bin\Debug\semana5.exe.config
+C:\Users\UCLAB820\source\repos\A_S3\semana5\semana5\bin\Debug\semana5.exe
+C:\Users\UCLAB820\source\repos\A_S3\semana5\semana5\bin\Debug\semana5.pdb
+C:\Users\UCLAB820\source\repos\A_S3\semana5\semana5\obj\Debug\semana5.csproj.AssemblyReference.cache
+C:\Users\UCLAB820\source\repos\A_S3\semana5\semana5\obj\Debug\semana5.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB820\source\repos\A_S3\semana5\semana5\obj\Debug\semana5.exe
+C:\Users\UCLAB820\source\repos\A_S3\semana5\semana5\obj\Debug\semana5.pdb
+C:\Users\UCLAB820\source\repos\A_S3\semana5\semana5\obj\Debug\semana5.exe.config
